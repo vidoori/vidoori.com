@@ -18,7 +18,7 @@ at the bottom — it is the rationale for the rules in `_redirects` and should n
 | Periwinkle | `#BAC0D1` | Secondary / muted accent |
 | Green | `#9AD389` | Accent highlight |
 
-## Site structure (40 pages: 21 pages + 19 posts)
+## Site structure (41 pages: 21 pages + 20 posts)
 
 ### Primary nav (`_src/site.json`)
 - **Who We Are** — `/who-we-are/`
@@ -145,12 +145,13 @@ The page is intended to include all employees; the current roster contains five 
 There is no Board of Advisors section. Individual bio URLs do not exist; the ten legacy
 `/who-we-are/leadership/<name>` paths 301 to `/who-we-are/` while the page is hidden.
 
-### Insights — 19 posts
+### Insights — 20 posts
 Category path segments in use: `news`, `cybersecurity`, `data`, `test-integration`,
 `cloud-native`, `innovations`. No publish dates are exposed anywhere on the site.
 
 | Post | Path |
 |---|---|
+| Vidoori to Attend NVSBE 2026 in Cleveland | `/news/vidoori-attending-nvsbe-2026/` |
 | Sahar Yamini Named a 2026 FinOps Awards Honoree | `/news/sahar-yamini-named-2026-finops-awards-honoree/` |
 | The Partnership Between Administrative and Synthetic Data | `/data/the-partnership-between-administrative-and-synthetic-data/` |
 | Embracing a Cloud-Native Mindset in Federal Agencies | `/cloud-native/embracing-a-cloud-native-mindset-in-federal-agencies/` |
@@ -188,7 +189,7 @@ Category path segments in use: `news`, `cybersecurity`, `data`, `test-integratio
 Turnstile guards submission — see [contact-form.md](contact-form.md).
 
 ### Media assets
-- `assets/img/` — logos only, copied from `logos/`. No photography; diagrams are inline SVG.
+- `assets/img/` — logos (copied from `logos/`), the SEWP VI contract-holder badge, and the NVSBE 2026 event banner. Diagrams are inline SVG.
 - `assets/docs/` — one PDF: `Vidoori_CapabilityStatement.pdf` (110 KiB).
 - No video. No `wp-content/` assets were carried over.
 

@@ -270,7 +270,7 @@ someone no longer listed is stale and should be repointed at `info@vidoori.com` 
 
 ## 8. Facts about the site
 
-40 pages: 21 pages + 19 posts. `docs/content-catalog.md` is the authoritative inventory —
+41 pages: 21 pages + 20 posts. `docs/content-catalog.md` is the authoritative inventory —
 what the site says and where each fact lives. Check it before hunting through files.
 
 **Nav:** Who We Are · What We Do · Solutions (VPT only, external) · Insights · Careers.
